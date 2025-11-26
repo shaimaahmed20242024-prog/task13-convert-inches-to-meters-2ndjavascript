@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: Barlow;
+}
+
+.container {
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 50px;
+}
+
+@font-face {
+    font-family: "Barlow";
+    src: url(../assets/fonts/Barlow-SemiBold.ttf);
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "Barlow";
+    src: url(../assets/fonts/Barlow-Medium.ttf);
+    font-weight: 500;
+}
+
+.allcontent {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0px;
+
+}
+
+h3 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 35px;
+    color: #1576D6;
+}
+
+h6 {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border: 1px solid #BBD0FF;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    padding: 50px;
+}
+
+.inches {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+input {
+    height: 50px;
+    border-radius: 12px;
+    border: 1px solid #6C757D80;
+}
+
+.meters {
+    border: 1px solid #F4C123;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+}
+
+img {
+    width: 100%;
+}
+
+button {
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    background-color: black;
+    height: 50px;
+    border-radius: 12px;
+}
+
+@media screen and (max-width:768px) {
+    .allcontent {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .picture {
+        order: 1;
+    }
+
+    .content {
+        order: 2;
+    }
+
+}
